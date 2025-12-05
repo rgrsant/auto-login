@@ -1,4 +1,4 @@
-# Automação Login-Logout utilizando Cypress
+# Automação de Login utilizando Cypress
 
 Este repositório contém testes automatizados de login utilizando Cypress para testes end-to-end (E2E).
 
@@ -109,4 +109,5 @@ Sinta-se à vontade para abrir issues ou pull requests com melhorias e correçõ
 ## 📄 Licença
 
 ISC
+
 
