@@ -18,7 +18,7 @@ git clone <url-do-repositório>
 
 2. Navegue até o diretório do projeto:
 ```bash
-cd "Automação Login utilizando Cypress"
+cd "Automação de Login utilizando Cypress"
 ```
 
 3. Instale as dependências:
@@ -109,5 +109,6 @@ Sinta-se à vontade para abrir issues ou pull requests com melhorias e correçõ
 ## 📄 Licença
 
 ISC
+
 
 
